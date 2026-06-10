@@ -1,11 +1,11 @@
 # Dependencies
 node_modules/
+package-lock.json
 
-# Environment variables (contains secrets)
+# Environment variables
 .env
-
-# Deployment
-sakura-deploy.zip
+.env.local
+.env.production
 
 # OS files
 .DS_Store
@@ -14,6 +14,12 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Logs
 *.log
+npm-debug.log*
+
+# Discloud
+discloud.config

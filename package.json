@@ -1,11 +1,45 @@
 {
   "name": "sakura-anime-bot",
-  "version": "1.0.0",
-  "description": "Sakura - AI Anime Character Bot | شخصية أنمي ذكية بذكاء اصطناعي من Groq",
+  "version": "2.0.0",
+  "description": "Sakura — AI Anime Character Bot for Discord. Speaks 14+ languages, remembers your name, searches anime on MyAnimeList. Powered by Groq AI & Jikan API.",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "check": "node -c index.js",
+    "lint": "node -c index.js"
   },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "anime",
+    "anime-bot",
+    "ai",
+    "chatbot",
+    "groq",
+    "llama",
+    "jikan",
+    "myanimelist",
+    "multi-language",
+    "arabic",
+    "japanese",
+    "korean",
+    "sakura",
+    "discord-js",
+    "nodejs",
+    "ai-chatbot",
+    "anime-search",
+    "nsfw-filter"
+  ],
+  "author": "bilal36i",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jomaabilal90-dotcom/sakura-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jomaabilal90-dotcom/sakura-bot/issues"
+  },
+  "homepage": "https://github.com/jomaabilal90-dotcom/sakura-bot#readme",
   "dependencies": {
     "discord.js": "^14.16.3",
     "groq-sdk": "^0.15.0",
