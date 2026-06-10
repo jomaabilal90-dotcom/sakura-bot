@@ -1,0 +1,43 @@
+name: Question / Help
+description: Ask a question about Sakura bot
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question about Sakura? We're happy to help! Please check the [FAQ](https://github.com/jomaabilal90-dotcom/sakura-bot#faq) section in the README first.
+        
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+      placeholder: "How do I...?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      description: What is your question about?
+      options:
+        - Installation / Setup
+        - Configuration (.env, discloud)
+        - AI / Chat Behavior
+        - Language Support
+        - Anime Search
+        - Self-Hosting
+        - Discloud Deployment
+        - Privacy / Data
+        - Modifying the Code
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Any relevant context (error messages, screenshots, what you've tried)
+      placeholder: "I tried... and got..."

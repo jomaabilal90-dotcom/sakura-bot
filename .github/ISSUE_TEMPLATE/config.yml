@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discord Server
+    url: https://discord.com/oauth2/authorize?client_id=1514160353313816698&scope=bot&permissions=274877975552
+    about: Add Sakura to your Discord server to try her out
+  - name: Top.gg Page
+    url: https://top.gg/bot/1514160353313816698
+    about: Vote for Sakura on Top.gg

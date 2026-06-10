@@ -1,0 +1,67 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Sakura bot
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please describe your idea clearly so we can evaluate it.
+        
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Motivation
+      description: Is your feature request related to a problem? What motivated this idea?
+      placeholder: "I wish Sakura could... because currently..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you'd like to see
+      placeholder: "Sakura should be able to..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      description: What area does this feature belong to?
+      options:
+        - AI Chat / Personality
+        - Language Support
+        - Anime / Manga Features
+        - NSFW / Moderation
+        - Memory / User Profiles
+        - Commands / Interactions
+        - Performance / Stability
+        - UI / Visuals
+        - Integration (APIs, Services)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative solutions?
+      placeholder: "I also thought about..."
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example Usage
+      description: Show how this feature would be used
+      placeholder: |
+        User: @Sakura [new feature usage]
+        Sakura: [expected response]
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Any other context, screenshots, or references
